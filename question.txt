@@ -1,0 +1,8 @@
+5.Write a program in any high level language to draw a polygon of your own size and perform folowing 2D Transformations.
+a) 2D - Translation
+b) 2D - Rotation
+c) 2D - Scaling
+d) 2D - Reflection
+e) 2D - Shear
+
+d) Reflection about X-axis, Y-axis, origin
