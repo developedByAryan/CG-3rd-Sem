@@ -1,5 +1,8 @@
-Lab 1: Write a program in any high level language to implement DDA line drawing algorithm
+5.Write a program in any high level language to draw a polygon of your own size and perform folowing 2D Transformations.
+a) 2D - Translation
+b) 2D - Rotation
+c) 2D - Scaling
+d) 2D - Reflection
+e) 2D - Shear
 
-Lab 2: Write a program in any high level language to implement Bresenham's line algorithm for 
-a) |m| < 1
-b) |m| > 1
+In d number, Reflection about X-axis, Y-axis, origin
